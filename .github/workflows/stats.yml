@@ -1,4 +1,4 @@
-# Draws the GitHub stats and top languages cards and publishes the SVGs to the
+# Draws the GitHub stats and merged PRs cards and publishes the SVGs to the
 # `stats-output` branch. Replaces the public github-readme-stats.vercel.app
 # server, which has been shut down.
 name: stats
@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/stats.yml]
+    paths: [.github/workflows/stats.yml, scripts/merged_prs.py]
 
 permissions:
   contents: write
@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v6
+
       # fail_on_error keeps the last good cards if GitHub's API has a problem.
       - name: Generate stats card
         uses: stats-organization/github-readme-stats-action@v2
@@ -29,14 +31,10 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate top languages card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=dark
-          path: dist/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-          fail_on_error: true
+      - name: Generate merged PRs card
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/merged_prs.py "${{ github.repository_owner }}" dist/merged-prs.svg
 
       - name: Publish to stats-output branch
         env:
