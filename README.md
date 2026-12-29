@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 - 🌱 I’m currently learning Rust
 
 ![kosiew's GitHub Stats](https://raw.githubusercontent.com/kosiew/kosiew/stats-output/stats.svg)
-![Merged pull requests by project](https://raw.githubusercontent.com/kosiew/kosiew/stats-output/merged-prs.svg)
+![Merged and reviewed pull requests by project](https://raw.githubusercontent.com/kosiew/kosiew/stats-output/merged-prs.svg)
 
 ![My skyline](https://raw.githubusercontent.com/kosiew/kosiew/output/skyline.svg)
 

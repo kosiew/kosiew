@@ -1,4 +1,4 @@
-# Draws the GitHub stats and merged PRs cards and publishes the SVGs to the
+# Draws the GitHub stats and pull requests cards and publishes the SVGs to the
 # `stats-output` branch. Replaces the public github-readme-stats.vercel.app
 # server, which has been shut down.
 name: stats
@@ -31,7 +31,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate merged PRs card
+      - name: Generate pull requests card
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/merged_prs.py "${{ github.repository_owner }}" dist/merged-prs.svg
