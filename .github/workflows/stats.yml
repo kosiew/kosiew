@@ -1,0 +1,51 @@
+# Draws the GitHub stats and top languages cards and publishes the SVGs to the
+# `stats-output` branch. Replaces the public github-readme-stats.vercel.app
+# server, which has been shut down.
+name: stats
+
+on:
+  schedule:
+    - cron: "57 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/stats.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # fail_on_error keeps the last good cards if GitHub's API has a problem.
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=dark
+          path: dist/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=dark
+          path: dist/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Publish to stats-output branch
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir out && cp dist/*.svg out/ && cd out
+          git init -q -b stats-output
+          git add .
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -qm "Update stats cards"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" stats-output

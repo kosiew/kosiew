@@ -17,8 +17,8 @@ Here are some ideas to get you started:
 
 - 🌱 I’m currently learning Rust
 
-![kosiew's GitHub Stats](https://github-readme-stats.vercel.app/api?username=kosiew&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kosiew&layout=compact&theme=dark)
+![kosiew's GitHub Stats](https://raw.githubusercontent.com/kosiew/kosiew/stats-output/stats.svg)
+![Top Langs](https://raw.githubusercontent.com/kosiew/kosiew/stats-output/top-langs.svg)
 
 ![My skyline](https://raw.githubusercontent.com/kosiew/kosiew/output/skyline.svg)
 
