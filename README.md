@@ -21,3 +21,9 @@ Here are some ideas to get you started:
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kosiew&layout=compact&theme=dark)
 
 ![My skyline](https://raw.githubusercontent.com/kosiew/kosiew/output/skyline.svg)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kosiew/kosiew/snake-output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kosiew/kosiew/snake-output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/kosiew/kosiew/snake-output/github-snake.svg" />
+</picture>
