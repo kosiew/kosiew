@@ -1,6 +1,5 @@
 # Draws a snake eating the contribution graph and publishes the SVGs to the
-# `snake-output` branch. This is separate from `output`, which skyline.yml
-# force-pushes with only its own file.
+# `snake-output` branch.
 name: snake
 
 on:

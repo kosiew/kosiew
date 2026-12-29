@@ -20,8 +20,6 @@ Here are some ideas to get you started:
 ![kosiew's GitHub Stats](https://raw.githubusercontent.com/kosiew/kosiew/stats-output/stats.svg)
 ![Merged and reviewed pull requests by project](https://raw.githubusercontent.com/kosiew/kosiew/stats-output/merged-prs.svg)
 
-![My skyline](https://raw.githubusercontent.com/kosiew/kosiew/output/skyline.svg)
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kosiew/kosiew/snake-output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kosiew/kosiew/snake-output/github-snake.svg" />
