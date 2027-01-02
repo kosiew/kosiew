@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">kosiew's pull requests: 161 merged, 755 reviewed</title>
+  <desc id="desc">apache/datafusion: 109 merged, 703 reviewed; apache/datafusion-python: 35 merged, 37 reviewed; apache/datafusion-spark: 0 merged, 14 reviewed; apache/arrow-rs: 4 merged, 1 reviewed; adriangb/datafusion-benchmarking: 4 merged, 0 reviewed; agno-agi/agno: 2 merged, 0 reviewed; apache/airflow: 2 merged, 0 reviewed; samber/ro: 2 merged, 0 reviewed; helm/helm: 1 merged, 0 reviewed; nuno-faria/datafusion-python: 1 merged, 0 reviewed; Omega359/arrow-datafusion: 1 merged, 0 reviewed</desc>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; }
+    .header { font-size: 18px; font-weight: 600; fill: #fff; }
+    .total { font-size: 12px; font-weight: 600; fill: #fff; }
+    .repo { font-size: 13px; font-weight: 600; fill: #c9c9c9; }
+    .lang { font-size: 12px; fill: #9f9f9f; }
+  </style>
+  <rect x="0.5" y="0.5" width="466" height="194" rx="4.5" fill="#151515" stroke="#e4e2e2"/>
+  <text class="header" x="25" y="35">Open Source Pull Requests</text>
+  <text class="total" x="357" y="78" text-anchor="end">161 merged</text>
+  <text class="total" x="442" y="78" text-anchor="end">755 reviewed</text>
+  <clipPath id="bar"><rect x="25" y="50" width="417" height="8" rx="4"/></clipPath>
+  <g clip-path="url(#bar)"><rect x="25.00" y="50" width="380.58" height="8" fill="#dea584"/><rect x="405.58" y="50" width="35.05" height="8" fill="#3572A5"/><rect x="440.63" y="50" width="1.37" height="8" fill="#00ADD8"/></g>
+  <circle cx="30" cy="96" r="5" fill="#dea584"/><text class="repo" x="43" y="100">apache/datafusion</text><text class="lang" x="297" y="100" text-anchor="end">Rust</text><text class="repo" x="357" y="100" text-anchor="end">109</text><text class="repo" x="442" y="100" text-anchor="end">703</text>
+  <circle cx="30" cy="116" r="5" fill="#3572A5"/><text class="repo" x="43" y="120">apache/datafusion-python</text><text class="lang" x="297" y="120" text-anchor="end">Python</text><text class="repo" x="357" y="120" text-anchor="end">35</text><text class="repo" x="442" y="120" text-anchor="end">37</text>
+  <circle cx="30" cy="136" r="5" fill="#dea584"/><text class="repo" x="43" y="140">apache/datafusion-spark</text><text class="lang" x="297" y="140" text-anchor="end">Rust</text><text class="repo" x="357" y="140" text-anchor="end">0</text><text class="repo" x="442" y="140" text-anchor="end">14</text>
+  <circle cx="30" cy="156" r="5" fill="#dea584"/><text class="repo" x="43" y="160">apache/arrow-rs</text><text class="lang" x="297" y="160" text-anchor="end">Rust</text><text class="repo" x="357" y="160" text-anchor="end">4</text><text class="repo" x="442" y="160" text-anchor="end">1</text>
+  <text class="lang" x="43" y="180">7 more projects</text><text class="lang" x="357" y="180" text-anchor="end">13</text><text class="lang" x="442" y="180" text-anchor="end">0</text>
+</svg>
